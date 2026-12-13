@@ -7,8 +7,8 @@ PANDUAN AKSES PANEL USER / ADMIN - NASI CEKOT
 Untuk mengakses halaman dashboard pengelolaan menu, ketikkan "/login"
 di akhir alamat domain website:
 
-- Halaman Pengunjung : https://domain-anda.com/
-- Halaman Login Panel: https://domain-anda.com/login
+- Halaman Pengunjung : http://nasicekot.infinityfree.io/
+- Halaman Login Panel: http://nasicekot.infinityfree.io/login
 
 *Catatan: Tombol login memang tidak ditampilkan di halaman utama.
 
