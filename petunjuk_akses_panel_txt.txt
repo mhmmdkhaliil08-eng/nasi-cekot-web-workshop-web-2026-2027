@@ -1,0 +1,38 @@
+====================================================================
+PANDUAN AKSES PANEL USER / ADMIN - NASI CEKOT
+====================================================================
+
+1. CARA MASUK KE PANEL USER / ADMIN
+--------------------------------------------------------------------
+Untuk mengakses halaman dashboard pengelolaan menu, ketikkan "/login"
+di akhir alamat domain website:
+
+- Halaman Pengunjung : https://domain-anda.com/
+- Halaman Login Panel: https://domain-anda.com/login
+
+*Catatan: Tombol login memang tidak ditampilkan di halaman utama.
+
+
+2. ALASAN MENGAPA CARA KERJA DIBUAT SEPERTI INI
+--------------------------------------------------------------------
+a. Fokus Pengalaman Pelanggan (UI/UX):
+   Halaman depan dirancang khusus untuk visual produk dan katalog 
+   pelanggan agar terlihat bersih, rapi, dan bebas dari tombol-tombol 
+   internal yang tidak relevan bagi pembeli.
+
+b. Keamanan Lapis Awal (Security by Obscurity):
+   Menyembunyikan tautan login dari menu navigasi publik mengurangi 
+   risiko percobaan masuk oleh pengunjung iseng maupun bot otomatis 
+   yang memindai tautan di halaman depan.
+
+c. Efisiensi Alur Pengguna:
+   Pembeli tidak diwajibkan membuat akun untuk melihat menu, sehingga 
+   fitur login hanya diperuntukkan bagi admin/pengelola yang sudah 
+   mengetahui alamat rute khusus (/login).
+
+d. Proteksi Server (Middleware Auth):
+   Meskipun link login disembunyikan, seluruh halaman pengelolaan 
+   (seperti kelola menu) tetap dikunci menggunakan middleware auth 
+   Laravel. Akses langsung ke halaman internal tanpa login akan 
+   otomatis ditolak dan dialihkan ke rute /login.
+====================================================================
